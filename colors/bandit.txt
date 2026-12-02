@@ -1,0 +1,155 @@
+# Saving this file will update the current colour scheme.
+Basis:None
+Colours:
+	Violet:#EE82EE
+	CoralRed:#FF4040
+Dark:
+	Normal:White,Black
+	Comment:Green
+	DoxygenComment:#008800
+	cDoxyComment:@DoxygenComment
+	DoxygenKeyword:#88ffdd
+	DoxygenLink:#7777ff
+	DoxygenTable:#00bb00
+	DoxygenTableLines:#88ffdd
+	LintComment:#00ff88
+	Constant:#ffff66
+	String:LightYellow
+	Character:DarkYellow
+	PreProc:#5555FF,Style=Bold
+	Include:@PreProc
+	Define,Macro,DoxygenSeeAlsoLink:@Include
+	PreCondit:#8888FF,Style=Bold
+	Statement:@PreProc
+	Conditional:#7777FF
+	Repeat:#7777FF
+	Label:#5555FF
+	Exception:#7777FF
+	Operator:#7777FF
+	Identifier:@LocalVariable
+	FunctionParameter:#DDD14C
+	Function:#009999
+	Method:#009966
+	Class:#DD9070
+	Conceal:#2222FF
+	DefinedName:Violet
+	EnumerationValue:#C000C0
+	EnumerationName:#FF22FF
+	Member:DarkGrey
+	Union:Grey
+	GlobalVariable:#888800
+	LocalVariable:#AAA14C
+	GlobalConstant:#BBBB00
+	Type:#FF8000
+	StorageClass:CoralRed
+	Structure:#FF8080
+	Special:CoralRed
+	SpecialChar:Red
+	SpecialKey:#777777
+	NonText:#777777
+	MatchParen:Yellow,Style=Underline
+	Error:White,Red
+	NonIndentTabError:SP=#FFAA00,Style=Undercurl
+	Todo:Blue,Yellow
+	Folded:#CCCCFF,#222222
+	FoldColumn:DarkBlue,Grey
+	Pmenu:#442206,#FFFF77
+	LineNr:Purple,LightGrey
+	StatusLine:Black,LightGrey
+	StatusLineNC:Black,DarkGrey
+	VertSplit:Black,White
+	SpellBad:Style=Undercurl,SP=Red
+	SignColumn:BG=#222222
+	Title:#8888FF,Style=Bold
+	pandocH1:#8888FF,Style=Bold
+	pandocH2:#55AAFF,Style=Bold
+	pandocH3:#88BBFF,Style=Bold
+	pandocH4:#AA88FF,Style=Bold
+	pandocH5:#8888FF,Style=Bold
+	pandocH6:#55AAFF,Style=Bold
+	htmlLink:#8888FF,Style=Underline
+	htmlH1:#8888FF
+	htmlH2:#8888FF
+	htmlH3:#8888FF
+	htmlH4:#8888FF
+	htmlH5:#8888FF
+	htmlH6:#8888FF
+	Delimiter:DarkCyan
+	hlLevel0:@Delimiter
+	hlLevel1:#bfbf00
+	hlLevel2:Red
+	hlLevel3:#3344FF
+	hlLevel4:#996622
+	hlLevel5:#ff2222
+	hlLevel6:#4444ff
+	hlLevel7:#ffff44
+	hlLevel8:#96cdcd
+	hlLevel9:#698b22
+	EasyMotionTarget:Red,#333333
+	gcovExecuted:DarkGreen
+	gcovNotExecuted:Red
+	gcovNoCode:Grey
+	ALEVirtualTextError:Red
+	ALEVirtualTextWarning:#ffff44
+	ALEVirtualTextInfo:#96cdcd
+	ALEVirtualTextStyleError:#FF8080
+	ALEVirtualTextStyleWarning:#bfbf00
+	ALEErrorSign:Red
+	ALEWarningSign:#ffff44
+	ALEInfoSign:#96cdcd
+	ALEStyleErrorSign:#FF8080
+	ALEStyleWarningSign:#bfbf00
+	CocInlayHint:#96cdcd,#222222,Style=Italic
+	CocHint:@CocInlayHint
+	CocCodeLens:@CocInlayHint
+	# Standard Coc Variable Types
+	CocSemTypeClass:@Class
+	CocSemTypeComment:@Comment
+	CocSemTypeEnum:@Constant
+	CocSemTypeEnumMember:@EnumerationName
+	CocSemTypeEvent:@Identifier
+	CocSemTypeField:@Member
+	CocSemTypeFunction:@Function
+	CocSemTypeInterface:@Class
+	CocSemTypeKeyword:@Statement
+	CocSemTypeMacro:@DefinedName
+	CocSemTypeMethod:@Method
+	CocSemTypeNamespace:@Class
+	CocSemTypeNumber:@Constant
+	CocSemTypeOperator:@Operator
+	CocSemTypeParameter:@FunctionParameter
+	CocSemTypeParameter:@Identifier
+	CocSemTypeProperty:@Member
+	CocSemTypeString:@String
+	CocSemTypeStruct:@Structure
+	CocSemTypeType:@Type
+	CocSemTypeVariable:@LocalVariable
+	# Coc Variable Types that depend on my patch - Constants
+	CocSemTypeStaticConstantVariable:@GlobalConstant
+	CocSemTypeFileConstantVariable:@GlobalConstant
+	CocSemTypeGlobalConstantVariable:@GlobalConstant
+	CocSemTypeClassConstantVariable:@GlobalConstant
+	CocSemTypeConstantVariable:@Constant
+	# Variables
+	CocSemTypeStaticVariable:@Union
+	CocSemTypeFileVariable:@Union
+	# Functions
+	CocSemTypeGlobalFunction:@Function
+	CocSemTypeClassFunction:@Function
+	CocSemTypeFileFunction:@Function
+
+
+LightAuto:True
+LightOverride:
+	Comment:DarkGreen
+	String:#663300
+	Union:DarkGrey
+	Identifier:Blue
+	Operator:#222288
+	LineNr:BG=Grey
+	StatusLine:White,Black
+	SignColumn:BG=LightGrey
+	SpecialKey:#AAAAAA
+	NonText:#AAAAAA
+
+# vim: ff=unix:noet:ft=EasyColour
